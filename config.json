@@ -1,6 +1,6 @@
 {
   "autonomy_level": 1,
-  "max_new_products_per_day": 2,
+  "max_new_products_per_day": 5,
   "image_provider": "cloudflare",
   "pages_per_book": 30,
   "themes": [
