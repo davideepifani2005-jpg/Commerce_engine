@@ -100,7 +100,7 @@ def build_book(title, subtitle, theme, n_images, folder, cfg, seed_base=0):
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
     provider = cfg["image_provider"]
-    imgs = [imagegen.get_page(provider, theme, seed_base + i) for i in range(n_images)]
+    imgs = [imagegen.get_page(provider, theme, seed_base + i, i) for i in range(n_images)]
     kdp = cfg["kdp"]
     interior = folder / "interior.pdf"
     total = build_interior(title, imgs, interior, kdp["trim_in"])

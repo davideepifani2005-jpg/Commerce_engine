@@ -21,6 +21,10 @@ Es wird nichts veroeffentlicht, bestellt oder bezahlt.
 - **KDP:** kdp.amazon.com -> neues Taschenbuch -> Texte aus `kdp_upload.txt` kopieren, PDFs hochladen, KI-Inhalt angeben. Danach Befehl `mark-live`.
 - **Notbremse:** Datei `data/STOP` im Repo anlegen, dann erstellt das System nichts mehr.
 
+## Bilder (Cloudflare Workers AI, kostenlos bis 10.000 Neurons/Tag)
+Secrets `CLOUDFLARE_ACCOUNT_ID` und `CLOUDFLARE_API_TOKEN` anlegen und im Workflow beim Schritt
+"Befehl ausfuehren" als `env:` durchreichen. Erste echte Antwort der Schnittstelle ist noch ungetestet.
+
 ## Stand ehrlich
 - Getestet: Finanzrechner, Filter fuer Marken/Figuren, PDF- und Cover-Erzeugung, Qualitaetspruefung, Dashboard (lokal, 5 Tests).
 - **Nicht getestet:** der GitHub-Ablauf selbst (Actions, Pages), da ich keinen Zugriff auf dein Konto habe.

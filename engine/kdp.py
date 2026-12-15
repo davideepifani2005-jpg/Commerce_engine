@@ -4,7 +4,8 @@ from pathlib import Path
 from .guardrails import assert_clean
 from . import finance
 
-THEME_DE = {"mandala": "Mandalas", "flowers": "Blumen", "geometric": "geometrische Muster"}
+THEME_DE = {"mandala": "Mandalas", "flowers": "Blumen", "geometric": "geometrische Muster",
+            "waldtiere": "Waldtiere", "meerestiere": "Meerestiere"}
 
 def make_listing(theme, pages_images):
     t = THEME_DE.get(theme, theme)
