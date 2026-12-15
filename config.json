@@ -1,0 +1,16 @@
+{
+  "autonomy_level": 1,
+  "max_new_products_per_day": 2,
+  "image_provider": "procedural",
+  "pages_per_book": 30,
+  "themes": ["mandala", "flowers", "geometric"],
+  "currency": "EUR",
+  "kdp": {
+    "trim_in": [8.5, 11],
+    "royalty_rate": 0.6,
+    "print_fixed_cost": 1.0,
+    "print_cost_per_page": 0.012,
+    "spine_in_per_page": 0.002252,
+    "note": "Richtwerte (US, s/w, Weiss). Vor Veroeffentlichung im KDP-Preisrechner pruefen."
+  }
+}

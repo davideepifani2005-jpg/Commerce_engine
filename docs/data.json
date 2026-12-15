@@ -1,0 +1,63 @@
+{
+ "generated": "2026-12-15T08:47:12+00:00",
+ "kpi": {
+  "revenue": 0,
+  "profit": 0,
+  "sales": 0,
+  "products": 1,
+  "test_sales": 0
+ },
+ "pending": [
+  {
+   "id": 1,
+   "kind": "coloring_book",
+   "title": "Mandalas Malbuch fuer Erwachsene und Kinder",
+   "theme": "mandala",
+   "status": "pending_approval",
+   "pages": 64,
+   "price": 6.99,
+   "est_profit": 2.43,
+   "folder": "/home/runner/work/Commerce_engine/Commerce_engine/output/book_0001_mandala",
+   "qa": "ok",
+   "created": "2026-12-15T08:47:12+00:00",
+   "is_test": 0
+  }
+ ],
+ "errors": [],
+ "products": [
+  {
+   "id": 1,
+   "kind": "coloring_book",
+   "title": "Mandalas Malbuch fuer Erwachsene und Kinder",
+   "theme": "mandala",
+   "status": "pending_approval",
+   "pages": 64,
+   "price": 6.99,
+   "est_profit": 2.43,
+   "folder": "/home/runner/work/Commerce_engine/Commerce_engine/output/book_0001_mandala",
+   "qa": "ok",
+   "created": "2026-12-15T08:47:12+00:00",
+   "is_test": 0
+  }
+ ],
+ "top": [
+  {
+   "title": "Mandalas Malbuch fuer Erwachsene und Kinder",
+   "profit": 0
+  }
+ ],
+ "log": [
+  {
+   "ts": "2026-12-15T08:47:12+00:00",
+   "actor": "system",
+   "action": "book_created",
+   "detail": "id=1 status=pending_approval pages=64"
+  }
+ ],
+ "platforms": {
+  "KDP": "manuell (Upload-Paket)",
+  "Printify": "noch nicht verbunden",
+  "Etsy": "noch nicht verbunden",
+  "Pinterest": "noch nicht verbunden"
+ }
+}
