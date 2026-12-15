@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T08:47:12+00:00",
+ "generated": "2026-12-15T09:02:38+00:00",
  "kpi": {
   "revenue": 0,
   "profit": 0,
@@ -7,22 +7,7 @@
   "products": 1,
   "test_sales": 0
  },
- "pending": [
-  {
-   "id": 1,
-   "kind": "coloring_book",
-   "title": "Mandalas Malbuch fuer Erwachsene und Kinder",
-   "theme": "mandala",
-   "status": "pending_approval",
-   "pages": 64,
-   "price": 6.99,
-   "est_profit": 2.43,
-   "folder": "/home/runner/work/Commerce_engine/Commerce_engine/output/book_0001_mandala",
-   "qa": "ok",
-   "created": "2026-12-15T08:47:12+00:00",
-   "is_test": 0
-  }
- ],
+ "pending": [],
  "errors": [],
  "products": [
   {
@@ -30,7 +15,7 @@
    "kind": "coloring_book",
    "title": "Mandalas Malbuch fuer Erwachsene und Kinder",
    "theme": "mandala",
-   "status": "pending_approval",
+   "status": "approved",
    "pages": 64,
    "price": 6.99,
    "est_profit": 2.43,
@@ -47,6 +32,12 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-12-15T09:02:38+00:00",
+   "actor": "user",
+   "action": "approved",
+   "detail": "id=1 paket=/home/runner/work/Commerce_engine/Commerce_engine/output/book_0001_mandala"
+  },
   {
    "ts": "2026-12-15T08:47:12+00:00",
    "actor": "system",
